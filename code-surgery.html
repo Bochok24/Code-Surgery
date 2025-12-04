@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Surgery: The IDE Edition</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Code Surgery: The IDE Edition</h1>
+        <div class="level-nav">
+            <button class="level-btn active" onclick="loadLevel(0)">Patient 1</button>
+            <button class="level-btn" onclick="loadLevel(1)">Patient 2</button>
+            <button class="level-btn" onclick="loadLevel(2)">Patient 3</button>
+            <button class="level-btn" onclick="loadLevel(3)">Patient 4</button>
+        </div>
+    </div>
+
+    <div class="main-container">
+        <div class="left-panel">
+            <div class="patient-chart">
+                <h2 id="patient-title">📋 Patient Chart</h2>
+                <div class="symptom">
+                    <h3>🩺 Symptom:</h3>
+                    <p id="symptom-text"></p>
+                </div>
+                <div class="objective">
+                    <h3>🎯 Objective:</h3>
+                    <p id="objective-text"></p>
+                </div>
+            </div>
+            <div class="hint-box">
+                <h3>💡 Surgical Hints:</h3>
+                <p id="hint-text"></p>
+            </div>
+        </div>
+
+        <div class="right-panel">
+            <div class="editor-header">
+                <span class="editor-title">🔧 Operating Table - <span id="file-name">Main.java</span></span>
+                <button class="run-btn" onclick="runOperation()">▶ Run Operation</button>
+            </div>
+            <div class="editor-area">
+                <textarea class="code-editor" id="code-editor" spellcheck="false"></textarea>
+            </div>
+        </div>
+    </div>
+
+    <div class="console-panel" id="console">
+        <div class="console-line console-info">💻 Console Output - Ready for surgery...</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
